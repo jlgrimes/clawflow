@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-50 text-gray-900;
+}
+
+.agent-status-idle { @apply text-green-600; }
+.agent-status-working { @apply text-blue-600; }
+.agent-status-thinking { @apply text-yellow-600; }
+.agent-status-waiting { @apply text-gray-600; }
+.agent-status-error { @apply text-red-600; }
+
+.workflow-status-running { @apply text-blue-600; }
+.workflow-status-completed { @apply text-green-600; }
+.workflow-status-failed { @apply text-red-600; }
